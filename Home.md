@@ -23,8 +23,8 @@ creates a room and automatically joins it.
 takes no data
 ### JOINROOM
 Joins an existing room by a roomId
+Data:
 
-Data
 | property | Type   |
 | -------- | ------ |
 | roomId   | String |
