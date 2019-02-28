@@ -19,7 +19,7 @@ The build lifecycle in maven is a an ordered sequence of phases. When a phase is
 Each of these phases can be run with `mvn` + `the phase` in a terminal in the root directory of our repository.
 
 ### Known errors
-* When creating jar files the following errors are thrown (https://github.com/inf112-v19/Bender/issues/48):
+* When creating jar files the following warnings are thrown (https://github.com/inf112-v19/Bender/issues/48):
 ```
 [WARNING] Configuration options: 'appendAssemblyId' is set to false, and 'classifier' is missing.
 Instead of attaching the assembly file: /home/petter/Documents/uib/inf112/bender/target/client-app.jar, it will become the file for main project artifact.
