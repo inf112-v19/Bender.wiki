@@ -17,5 +17,16 @@ The build lifecycle in maven is a an ordered sequence of phases. When a phase is
 * `deploy`: done in the build environment, copies the final package to the remote repository for sharing with other developers and projects (*not configured yet*)
 
 Each of these phases can be run with `mvn` + `the phase` in a terminal in the root directory of our repository.
+
+### Known errors
+* When creating jar files the following errors are thrown:
+```
+[WARNING] Configuration options: 'appendAssemblyId' is set to false, and 'classifier' is missing.
+Instead of attaching the assembly file: /home/petter/Documents/uib/inf112/bender/target/client-app.jar, it will become the file for main project artifact.
+NOTE: If multiple descriptors or descriptor-formats are provided for this project, the value of this file will be non-deterministic!
+[WARNING] Replacing pre-existing project main-artifact file: /home/petter/Documents/uib/inf112/bender/target/server-app.jar
+with assembly file: /home/petter/Documents/uib/inf112/bender/target/client-app.jar
+```
+
 ### Sources
 * https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html 
