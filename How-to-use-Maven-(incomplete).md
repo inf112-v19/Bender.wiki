@@ -8,3 +8,4 @@ The build lifecycle in maven is a an ordered sequence of phases. When a phase is
 * `verify`
 * `install`: this will create runnable jar-files (it is important to keep resources in *src/main/resources* to include them in the jar
 * `deploy`
+* `mvn clean compile assembly:single`
